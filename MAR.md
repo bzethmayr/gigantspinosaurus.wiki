@@ -11,5 +11,6 @@ Contains
 - a viewing angle
 - the hash of the prior information
 - an unattested version
+
 When published, contains
 - the signature of the above information (excepting version)
