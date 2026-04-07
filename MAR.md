@@ -4,7 +4,12 @@ A datatype and ABI that contains the minimum information necessary to capture th
 ### the MAR
 Contains
 - a seed/nonce
+- a frame index
+- the hash from the prior frame, or more seed.
 - a time in UTC epoch-seconds
 - a geoposition
 - a viewing angle
-- the signature of the prior information
+- the hash of the prior information
+- an unattested version
+When published, contains
+- the signature of the above information (excepting version)
