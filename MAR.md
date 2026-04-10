@@ -16,6 +16,8 @@ When published, contains
 - the signature of the above information (excepting version)
 
 ### the ABI
+Prioritizes obviousness and self-description over size.
+
 Example:
 ```text
 {   n   o   n   c   e   :   9 -6 @   -82 K   <   -86 -75 ,   
