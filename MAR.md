@@ -18,7 +18,7 @@ When published, contains
 ### the ABI
 Prioritizes obviousness and self-description over size.
 
-Example (random data - will not validate):
+Example (random data - will not validate. formatted poorly - will not parse):
 ```text
 {   n   o   n   c   e   :   L   11 -30 )   -8 ^   16 -25 ,   
 i   n   d   e   x   :   0 0 0 0 ,   p   r   i   o   r   
