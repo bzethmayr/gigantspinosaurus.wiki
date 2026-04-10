@@ -3,6 +3,7 @@ A datatype and ABI that contains the minimum information necessary to capture th
 
 ### the MAR
 Contains
+- a version
 - a seed/nonce
 - a frame index
 - the hash from the prior frame, or more seed.
@@ -10,10 +11,9 @@ Contains
 - a geoposition
 - a viewing angle
 - the hash of the prior information
-- an unattested version
 
 When published, contains
-- the signature of the above information (excepting version)
+- the signature of the above information
 
 ### the ABI
 Prioritizes obviousness and self-description over size.
