@@ -15,7 +15,7 @@ Contains
 When published, contains
 - the signature of the above information
 
-### the ABI
+### the [ABI](./ABI)
 Prioritizes obviousness and self-description over size.
 
 Example (random data - will not validate. formatted poorly - will not parse):
