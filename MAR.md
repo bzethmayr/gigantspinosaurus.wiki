@@ -18,7 +18,7 @@ When published, contains
 ### the ABI
 Prioritizes obviousness and self-description over size.
 
-Example:
+Example (random data - will not validate):
 ```text
 {   n   o   n   c   e   :   9 -6 @   -82 K   <   -86 -75 ,   
 i   n   d   e   x   :   0 0 0 0 ,   p   r   i   o   r   
