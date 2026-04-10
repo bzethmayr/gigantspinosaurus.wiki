@@ -20,33 +20,33 @@ Prioritizes obviousness and self-description over size.
 
 Example (random data - will not validate. formatted poorly - will not parse):
 ```text
-{   n   o   n   c   e   :   L   11 -30 )   -8 ^   16 -25 ,   
-i   n   d   e   x   :   0 0 0 0 ,   p   r   i   o   r   
-S   H   4   _   8   :   0 0 0 0 0 0 0 0 ,   u   
-t   c   E   p   o   c   h   S   e   c   o   n   d   s   :   A   
--38 v   20 19 -119 -37 #   ,   p   o   s   i   t   i   o   n   
-:   {   D   N   L   a   t   :   -64 G   -109 -79 )   -12 15 -24 
-,   D   E   L   o   n   g   :   @   U   12 -123 -118 -114 k   -108 
-,   M   U   p   :   @   -78 m   -43 -79 -26 x   -34 ,   n   o   
-r   t   h   :   U   _   N   O   R   T   H   ,   v   e   r   :   
-0 0 }   ,   o   r   i   e   n   t   a   t   i   o   n   :   
-{   Q   W   :   ?   -38 7   #   -75 21 -81 -24 ,   Q   X   :   
--65 -79 9   -125 -20 3   N   32 ,   Q   Y   :   -65 -37 %   -30 
--16 h   9   -56 ,   Q   Z   :   -65 -56 C   N   -36 c   7   8   
-,   f   r   a   m   e   :   {   x   :   U   _   H   A   N   D   
-,   y   :   U   _   V   E   R   T   ,   z   :   U   _   F   A   
-C   E   ,   h   a   n   d   e   d   :   U   _   H   A   N   D   
-,   n   o   r   t   h   :   U   _   N   O   R   T   H   ,   v   
-e   r   :   0 3 }   ,   v   e   r   :   0 0 }   ,   c   
-u   r   r   e   n   t   S   H   4   _   8   :   -67 8 &   -66 
-0   -19 Y   (   ,   s   i   g   n   a   t   u   r   e   :   {   
-e   d   2   5   5   1   9   P   u   b   :   -66 \   -71 -41 -46 
-N   -86 -1 +   -93 P   t   -18 -127 H   '   -1 -94 -46 -82 o   
--22 -34 -38 8   -85 0   F   2 -50 -85 -46 ,   e   d   2   5   
-5   1   9   :   -6 9   ?   -15 {   11 -87 :   -126 -122 -4 -107 
-^   26 y   A   -7 I   A   -74 !   -99 &   -108 27 p   -36 -118 
-20 )   -41 -127 16 -109 !   -4 -126 x   26 D   g   -127 Q   +   
--25 \   -84 10 t   "   -40 24 -51 -74 -84 ]   -75 N   26 32 
--124 -60 -62 5 ,   v   e   r   :   0 0 }   ,   v   e   r   
-:   0 0 }
+{   v   e   r   :   0 2 ,   n   o   n   c   e   :   -76 c   
+-8 Y   19 -18 o   -125 ,   i   n   d   e   x   :   0 0 0 
+0 ,   p   r   i   o   r   S   H   4   _   8   :   0 0 0 
+0 0 0 0 0 ,   u   t   c   E   p   o   c   h   S   e   
+c   o   n   d   s   :   A   -38 v   24 d   v   E   -94 ,   p   
+o   s   i   t   i   o   n   :   {   v   e   r   :   0 0 ,   
+D   N   L   a   t   :   -64 1   -39 n   ~   -105 -64 -64 ,   D   
+E   L   o   n   g   :   -64 T   -47 k   :   ,   -26 27 ,   M   
+U   p   :   -64 -99 15 1 -66 -54 11 \   ,   n   o   r   t   
+h   :   U   _   N   O   R   T   H   }   ,   o   r   i   e   n   
+t   a   t   i   o   n   :   {   v   e   r   :   0 1 ,   Q   
+W   :   ?   -45 -120 H   &   -35 -58 -128 ,   Q   X   :   ?   -47 
+-29 l   -54 -55 &   -96 ,   Q   Y   :   -65 -74 `   -19 -46 -108 
+-64 -64 ,   Q   Z   :   ?   -113 "   13 k   -124 -67 0 ,   f   
+r   a   m   e   :   {   v   e   r   :   0 4 ,   x   :   U   
+_   H   A   N   D   ,   y   :   U   _   V   E   R   T   ,   z   
+:   U   _   F   A   C   E   ,   h   a   n   d   e   d   :   U   
+_   H   A   N   D   ,   n   o   r   t   h   :   U   _   N   O   
+R   T   H   }   }   ,   c   u   r   r   e   n   t   S   H   4   
+_   8   :   s   R   -115 j   -39 1   G   !   ,   s   i   g   n   
+a   t   u   r   e   :   {   v   e   r   :   0 2 ,   e   d   
+2   5   5   1   9   P   u   b   :   -75 7   26 i   -90 -94 I   
+-111 15 -117 -119 Z   -42 25 -11 p   o   _   &   -61 :   -55 &   
+-121 f   -82 -42 S   l   -1 -104 a   ,   e   d   2   5   5   1   
+9   :   -58 O   -120 -122 -82 d   -1 11 n   -88 25 |   -24 d   
+|   -30 R   23 -52 -84 -63 f   26 .   -45 -102 4   f   -111 -49 
+=   l   -4 -40 -75 -127 -54 -52 -74 11 M   -126 s   -64 2   -34 
+-121 i   -39 20 j   -82 -6 -44 32 -4 -14 +   /   -80 -103 -26 
+-88 -12 }   }   
 ```
